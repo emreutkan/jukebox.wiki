@@ -1,5 +1,3 @@
-# Welcome to the jukebox wiki!
-
 ## Installation
 
 - `git clone https://github.com/emreutkan/jukebox.git`
